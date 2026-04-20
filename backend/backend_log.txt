@@ -1,0 +1,6 @@
+INFO:     Started server process [676422]
+INFO:     Waiting for application startup.
+2026-03-04 16:34:25,777 INFO app.main: Starting FormBuddy backend...
+2026-03-04 16:34:25,791 INFO app.main: Database tables ready.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
